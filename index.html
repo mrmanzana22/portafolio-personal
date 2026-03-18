@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portafolio Personal - Sebastian</title>
   <style>
+    :root {
+      --color-primary: #1a73e8;
+      --color-primary-dark: #1557b0;
+      --color-bg: #f8f9fa;
+      --color-surface: #ffffff;
+      --color-text: #202124;
+      --color-text-light: #5f6368;
+      --color-accent: #e8f0fe;
+      --color-border: #dadce0;
+    }
+
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -14,11 +25,15 @@
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       line-height: 1.6;
+      background-color: var(--color-bg);
+      color: var(--color-text);
     }
 
     header {
       text-align: center;
       padding: 60px 20px 40px;
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+      color: #ffffff;
     }
 
     header h1 {
@@ -30,16 +45,19 @@
       font-size: 1.1rem;
       max-width: 600px;
       margin: 0 auto;
+      opacity: 0.9;
     }
 
     #habilidades {
       padding: 40px 20px;
       text-align: center;
+      background-color: var(--color-surface);
     }
 
     #habilidades h2 {
       font-size: 2rem;
       margin-bottom: 24px;
+      color: var(--color-primary);
     }
 
     .lista-habilidades {
@@ -55,16 +73,21 @@
       border-radius: 24px;
       font-weight: 600;
       font-size: 1rem;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border: 1px solid var(--color-primary);
     }
 
     #libros {
       padding: 40px 20px;
       text-align: center;
+      background-color: var(--color-bg);
     }
 
     #libros h2 {
       font-size: 2rem;
       margin-bottom: 32px;
+      color: var(--color-primary);
     }
 
     .grilla-libros {
@@ -90,16 +113,20 @@
     .tarjeta-libro h3 {
       font-size: 1.1rem;
       margin-bottom: 4px;
+      color: var(--color-text);
     }
 
     .tarjeta-libro .autor {
       font-size: 0.9rem;
+      color: var(--color-text-light);
     }
 
     footer {
       text-align: center;
       padding: 24px 20px;
       font-size: 0.9rem;
+      background-color: var(--color-primary-dark);
+      color: #ffffff;
     }
 
     @media (max-width: 600px) {
