@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Personal - Sebastian</title>
+  <style>
+    :root {
+      --color-primary: #1a73e8;
+      --color-primary-dark: #1557b0;
+      --color-bg: #f8f9fa;
+      --color-surface: #ffffff;
+      --color-text: #202124;
+      --color-text-light: #5f6368;
+      --color-accent: #e8f0fe;
+      --color-border: #dadce0;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+      color: #ffffff;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    #habilidades {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: var(--color-surface);
+    }
+
+    #habilidades h2 {
+      font-size: 2rem;
+      margin-bottom: 24px;
+      color: var(--color-primary);
+    }
+
+    .lista-habilidades {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .lista-habilidades li {
+      padding: 10px 24px;
+      border-radius: 24px;
+      font-weight: 600;
+      font-size: 1rem;
+      background-color: var(--color-accent);
+      color: var(--color-primary);
+      border: 1px solid var(--color-primary);
+      transition: background-color 0.2s, color 0.2s;
+      cursor: default;
+    }
+
+    .lista-habilidades li:hover {
+      background-color: var(--color-primary);
+      color: #ffffff;
+    }
+
+    #libros {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: var(--color-bg);
+    }
+
+    #libros h2 {
+      font-size: 2rem;
+      margin-bottom: 32px;
+      color: var(--color-primary);
+    }
+
+    .grilla-libros {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+    }
+
+    .tarjeta-libro {
+      width: 200px;
+      background-color: var(--color-surface);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .tarjeta-libro:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .tarjeta-libro img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 6px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .tarjeta-libro h3 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: var(--color-text);
+    }
+
+    .tarjeta-libro .autor {
+      font-size: 0.9rem;
+      color: var(--color-text-light);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 0.9rem;
+      background-color: var(--color-primary-dark);
+      color: #ffffff;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .grilla-libros {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .tarjeta-libro {
+        width: 160px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <h1>Sebastian</h1>
+    <p>Desarrollador apasionado por la tecnología, la música y el deporte. Estudiante de la Universidad de la Costa.</p>
+  </header>
+  <main>
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul class="lista-habilidades">
+        <li>JavaScript</li>
+        <li>Guitarra</li>
+        <li>Fútbol</li>
+        <li>Vibecoding</li>
+        <li>Git/GitHub</li>
+      </ul>
+    </section>
+    <section id="libros">
+      <h2>Libros Favoritos</h2>
+      <div class="grilla-libros">
+        <article class="tarjeta-libro">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b3/El_principito_%28Salamandra%29.jpg" alt="Portada de El Principito">
+          <h3>El Principito</h3>
+          <p class="autor">Antoine de Saint-Exupéry</p>
+        </article>
+        <article class="tarjeta-libro">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/1984first.jpg" alt="Portada de 1984">
+          <h3>1984</h3>
+          <p class="autor">George Orwell</p>
+        </article>
+        <article class="tarjeta-libro">
+          <img src="https://m.media-amazon.com/images/I/41xShlnTZTL._SX376_BO1,204,203,200_.jpg" alt="Portada de Clean Code">
+          <h3>Clean Code</h3>
+          <p class="autor">Robert C. Martin</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2024 Sebastian &mdash; Universidad de la Costa</p>
+  </footer>
+</body>
+</html>
